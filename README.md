@@ -6,7 +6,7 @@ This assessment is for a **Mid-Senior Backend Engineer** role focused on product
 
 - Primary stack: `Node.js` (TypeScript recommended)
 - Databases: PostgreSQL or MySQL
-- Expected effort: 6-8 hours
+- Expected effort: 5-7 hours
 
 AI tools are allowed and encouraged. We are evaluating backend fundamentals, system thinking, and production readiness, not speed alone.
 
